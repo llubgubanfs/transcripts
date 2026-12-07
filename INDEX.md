@@ -5,6 +5,7 @@ Search: `grep -l 'tags:.*dsm' 20*/*.md`, or `grep -ril <word> 20*/`.
 
 | Date | Type | Title | Tags |
 | --- | --- | --- | --- |
+| 2026-12-07 | dsm | [DSM](2026/2026-12-07-dsm.md) | dsm, growth-portal, unit-tests, gp-359, gp-361, gp-354, hackathon |
 | 2026-12-01 | dsm | [DSM](2026/2026-12-01-dsm.md) | dsm, growth-portal, gp-342, gp-343, gp-346, gp-347, gp-348, gp-350, hackathon, upskilling, training-simulation |
 | 2026-11-23 | meeting | [Meeting with Ms. Marisa - Workshop Q4 fix, Custom reviews, team feedback](2026/2026-11-23-meeting-with-ms-marisa-workshop-q4-fix-custom-reviews-team-f.md) | meeting, growth-portal, custom-ranges, workshop, probationary, hackathon |
 | 2026-11-23 | dsm | [DSM](2026/2026-11-23-dsm.md) | dsm, growth-portal, gp-329, gp-325, gp-328, gp-327, gp-330 |
